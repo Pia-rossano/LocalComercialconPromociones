@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pandora - Promociones</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <img src="Imagenes/logo.jpg" alt="Logo pandora" width="150">
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="promociones">
+    <h1 class="titulo-promos"> Promociones exclusivas </h1>
+    <p class="subtitulo-promos">Aprovechá estas ofertas especiales y descubrí cuánto podés ahorrar </p>
+
+    <section class="tarjetas-promos">
+      <div class="tarjeta">
+        <h3> Llevá 2 y obtené 50% en el segundo</h3>
+        <p>Aplica a toda la línea de pulseras.</p>
+      </div>
+      <div class="tarjeta">
+        <h3> 3x2 en productos seleccionados</h3>
+        <p>Pagás 2, ¡te llevás 3!</p>
+      </div>
+      <div class="tarjeta">
+        <h3> 10% OFF en compras mayores a $30.000</h3>
+        <p>Descuento automático al finalizar la compra.</p>
+      </div>
+    </section>
+
+    <form id="promoForm" class="form-promos">
+      <label for="producto">Producto:</label>
+      <select id="producto" required>
+        <option value="">-- Seleccioná un producto --</option>
+        <option value="583400">Anillo Con Un Recubrimiento Oro Rosa 
+            De 14k ($583400) </option>
+        <option value="534600"> Anillo Princesa Rapunzel de Disney ($534600)</option>
+        <option value="627100"> Anillo de banda triple cruzado ($627100)</option>
+        <option value="593300"> Brazalete cadena de serpiente Corona ($593300)</option>
+        <option value="645000"> Brazalete de cuentas y pavé (645000)</option>
+        <option value="349000"> Brazalete Cadena de Serpiente con corazón ($349000)</option>
+        <option value="666000">Brazalete Cadena de Serpiente con Cierre ($666600) </option>
+        <option value="715400">Anillo con halo brillante 
+          en forma de gota ($715400) </option>
+        <option value="456700"> Anillo Racimo herbario reluciente ($456700) </option>
+        <option value="800000">Brazalete de La Bella y La Bestia De Disney ($800000)</option>
+      </select>
+
+      <label for="cantidad">Cantidad:</label>
+      <input type="number" id="cantidad" min="1" required>
+
+      <label for="promo">Promoción:</label>
+      <select id="promo" required>
+        <option value="">-- Seleccioná una promoción --</option>
+        <option value="50segundo">Llevá 2 y obtené 50% en el segundo</option>
+        <option value="3x2">3x2 en productos seleccionados</option>
+        <option value="10descuento">10% de descuento por compras mayores a $300.000</option>
+      </select>
+
+      <button type="submit" class="btn">Calcular ahorro </button>
+    </form>
+
+    <div id="resultado" class="resultado">
+      <p>Total sin descuento: <span id="totalSin"></span></p>
+      <p>Descuento aplicado: <span id="descuento"></span></p>
+      <p>Total final: <strong id="totalFinal"></strong></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Pandora - Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="promociones.js"></script>
+</body>
+</html>
+
